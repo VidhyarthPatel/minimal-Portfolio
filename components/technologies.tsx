@@ -1,61 +1,69 @@
+"use client";
+
 import React from 'react'
-import { 
-  SiHtml5, 
-  SiCss3, 
-  SiJavascript, 
-  SiTypescript, 
-  SiReact, 
-  SiNextdotjs, 
-  SiTailwindcss, 
-  SiNodedotjs, 
-  SiExpress, 
-  SiPostgresql, 
-  SiMongodb,
-  SiFigma,
-  SiVercel,
-  SiPostman,
-  SiGit,
-  SiGithub,
-  SiAmazonwebservices
+import {
+  SiPython,
+  SiJavascript,
+  SiGo,
+  SiCplusplus,
+  SiReact,
+  SiNodedotjs,
+  SiTensorflow,
+  SiPytorch,
+  SiScikitlearn,
 } from 'react-icons/si'
+import { motion } from "motion/react"
 
 function Technologies() {
   const technologies = [
-    { name: 'JavaScript', icon: <SiJavascript className="text-lg text-yellow-400" /> },
-    // { name: 'HTML', icon: <SiHtml5 className="text-lg text-orange-500" /> },
-    // { name: 'CSS', icon: <SiCss3 className="text-lg text-blue-500" /> },
-    { name: 'TypeScript', icon: <SiTypescript className="text-lg text-blue-600" /> },
-    { name: 'AWS', icon: <SiAmazonwebservices className="text-lg text-yellow-500" /> },
-    { name: 'React', icon: <SiReact className="text-lg text-cyan-400" /> },
-    { name: 'Next.js', icon: <SiNextdotjs className="text-lg text-white" /> },
-    { name: 'Node.js', icon: <SiNodedotjs className="text-lg text-green-600" /> },
-    { name: 'Express.js', icon: <SiExpress className="text-lg text-gray-400" /> },
-    { name: 'PostgreSQL', icon: <SiPostgresql className="text-lg text-blue-700" /> },
-    { name: 'MongoDB', icon: <SiMongodb className="text-lg text-green-500" /> },
-    { name: 'Figma', icon: <SiFigma className="text-lg text-purple-500" /> },
-    { name: 'Git', icon: <SiGit className="text-lg text-orange-500" /> },
-    { name: 'Vercel', icon: <SiVercel className="text-lg text-white" /> },
-    { name: 'Postman', icon: <SiPostman className="text-lg text-orange-400" /> },
-    { name: 'Tailwind CSS', icon: <SiTailwindcss className="text-lg text-cyan-500" /> },
-    { name: 'GitHub', icon: <SiGithub className="text-lg " /> },
+    { icon: SiPython, name: 'Python' },
+    { icon: SiJavascript, name: 'JavaScript' },
+    { icon: SiGo, name: 'Go' },
+    { icon: SiCplusplus, name: 'C/C++' },
+    { icon: SiReact, name: 'React' },
+    { icon: SiNodedotjs, name: 'Node.js' },
+    { icon: SiTensorflow, name: 'TensorFlow' },
+    { icon: SiPytorch, name: 'PyTorch' },
+    { icon: SiScikitlearn, name: 'Scikit-learn' },
   ]
 
   return (
-    <div className='pt-5 text-white'>
-        <h1 className='text-3xl font-bold mb-8'>Technologies</h1>
-        
-        <div className='flex flex-wrap gap-4'>
-          {technologies.map((tech) => (
-            <div 
-              key={tech.name}
-              className='flex items-center justify-center gap-3 px-[15px] py-[6px] bg-[#242323] rounded-[7px] hover:bg-gray-700 transition-colors duration-200 cursor-pointer border-dashed border-gray-400 border-1'
-            >
-              {tech.icon}
-              <span className='text-sm'>{tech.name}</span>
-            </div>
-          ))}
-        </div>
-    </div>
+    <section id="tech-stack" className='py-12'>
+      <div className="flex items-end justify-between mb-6">
+        <h2 className='text-2xl font-bold tracking-wide'>TECH STACK</h2>
+        <span className="text-xs font-mono text-muted-foreground mb-1">/// SECTION: 02</span>
+      </div>
+
+      <motion.div
+        className='flex flex-wrap gap-3'
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, margin: "-50px" }}
+        variants={{
+          hidden: { opacity: 0 },
+          visible: {
+            opacity: 1,
+            transition: {
+              staggerChildren: 0.05
+            }
+          }
+        }}
+      >
+        {technologies.map((tech, i) => (
+          <motion.div
+            key={i}
+            variants={{
+              hidden: { opacity: 0, scale: 0.8 },
+              visible: { opacity: 1, scale: 1 }
+            }}
+            className='px-4 py-2 bg-secondary border border-border text-sm hover:border-primary transition-colors inline-flex items-center gap-2'
+          >
+            <tech.icon className='w-4 h-4' />
+            {tech.name}
+          </motion.div>
+        ))}
+      </motion.div>
+    </section>
   )
 }
 

@@ -1,40 +1,57 @@
+"use client";
+
 import Image from "next/image";
 import Logo from "@/public/assets/logo.jpg";
-import { Button } from "./ui/button";
-import { Contact, FileTextIcon } from "lucide-react";
-import AnimatedHand from "../components/animatedHand";
+import { FadeIn } from "@/components/ui/motion-wrapper";
+import { motion } from "framer-motion";
 
 export default function Hero() {
   return (
-    <div className="mx-auto pt-[5vw]">
-      <div className="flex items-center">
+    <div id="home" className="mx-auto pt-16 pb-12 text-center">
+      {/* Profile Image */}
+      <FadeIn delay={0.2} className="flex justify-center mb-8">
         <Image
           src={Logo}
-          alt="Hero Image"
-          width={0}
-          height={0}
-          className="w-[9vw] h-[9vw] object-contain rounded-full border-[0.5vw] border-black"
+          alt="Vidhyarth Patel"
+          width={180}
+          height={180}
+          className="rounded-full border-2 border-border"
         />
-        <div>
-          <h1 className="text-[1.6vw] font-bold ml-[2vw] leading-tight">
-            Hi, <AnimatedHand /> I'm Vidhyarth —{" "}
-            <span className="text-gray-400">Full Stack web developer.</span>
-          </h1>
-        </div>
+      </FadeIn>
+
+      {/* Name */}
+      <div className="flex flex-col items-center justify-center text-center mb-6">
+        <motion.h1
+          initial={{ opacity: 0, clipPath: "inset(0 100% 0 0)" }}
+          animate={{ opacity: 1, clipPath: "inset(0 0% 0 0)" }}
+          transition={{ duration: 0.8, delay: 0.5, ease: "easeOut" }}
+          className="text-4xl font-bold tracking-wide mb-2"
+        >
+          VIDHYARTH PATEL
+        </motion.h1>
       </div>
 
-      <h3 className="text-[1vw] leading-[1.2vw] mt-[1vw] max-w-[60vw]">
-        Developing full-stack web apps with React, Next.js, TypeScript, TailwindCSS, Node.js, Express.js, PostgreSQL and MongoDB
-      </h3>
+      {/* Title */}
+      <FadeIn delay={0.7}>
+        <p className="text-muted-foreground text-lg mb-2 text-center">
+          SOFTWARE DEVELOPER & AI ENGINEER
+        </p>
+      </FadeIn>
 
-      <div className="flex flex-wrap gap-[1vw] mt-[1vw]">
-        <Button variant={"secondary"} className="cursor-pointer">
-          <FileTextIcon className="w-[1.2vw] h-[1.2vw] mr-[0.5vw]" /> Resume
-        </Button>
-        <Button className="cursor-pointer">
-          <Contact className="w-[1.2vw] h-[1.2vw] mr-[0.5vw]" /> Contact Me
-        </Button>
-      </div>
+      <FadeIn delay={0.8}>
+        <p className="text-sm text-muted-foreground mb-8 text-center">
+          Based in: Pune, India
+        </p>
+      </FadeIn>
+
+      {/* Description */}
+      <FadeIn delay={0.9}>
+        <p className="max-w-2xl mx-auto text-center leading-relaxed text-muted-foreground">
+          I build scalable software solutions and AI systems that solve real problems.
+          Currently working with Python, Golang, and modern web technologies to create
+          applications that perform.
+        </p>
+      </FadeIn>
     </div>
   );
 }
