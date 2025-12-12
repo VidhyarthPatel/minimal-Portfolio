@@ -9,6 +9,7 @@ import ExploreMore from "@/components/exploreMore";
 import Footer from "@/components/footer";
 import ClientLayout from "@/components/clientLayout";
 import Socials from "@/components/socials";
+import SpotifySection from "@/components/spotify";
 
 export default function Home() {
   return (
@@ -18,6 +19,7 @@ export default function Home() {
         <WhatIDo />
         <Technologies />
         <Socials />
+        <SpotifySection />
         <ExperienceSection />
         <CurrentFocus />
         <Projects />
