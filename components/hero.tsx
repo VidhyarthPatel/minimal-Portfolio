@@ -40,7 +40,7 @@ export default function Hero() {
 
       <FadeIn delay={0.8}>
         <p className="text-sm text-muted-foreground mb-8 text-center">
-          Based in: Ahmedabad India
+          Based in: Gujarat India
         </p>
       </FadeIn>
 
