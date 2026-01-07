@@ -33,7 +33,7 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
     const toggleTheme = async (e?: React.MouseEvent) => {
         const newTheme = theme === "dark" ? "light" : "dark";
 
-        // @ts-ignore - View Transitions API is not yet in all TS definitions
+        // View Transitions API check
         if (!document.startViewTransition || !e) {
             setTheme(newTheme);
             return;
@@ -47,7 +47,7 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
             Math.max(y, innerHeight - y)
         );
 
-        // @ts-ignore
+        // View Transitions API might not be in all TS definitions yet, but if it compiles, we don't need ignore
         const transition = document.startViewTransition(() => {
             setTheme(newTheme);
         });

@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useEffect, useRef } from "react";
-import { Play, Pause, SkipBack, SkipForward, Music, ExternalLink, Loader2 } from "lucide-react";
+import { Play, Pause, SkipBack, SkipForward, Music, ExternalLink } from "lucide-react";
 import { motion } from "motion/react";
 import { FadeIn } from "@/components/ui/motion-wrapper";
 
@@ -19,6 +19,7 @@ interface SpotifyData {
 declare global {
     interface Window {
         onSpotifyWebPlaybackSDKReady: () => void;
+        // eslint-disable-next-line @typescript-eslint/no-explicit-any
         Spotify: any;
     }
 }
@@ -35,6 +36,7 @@ export default function SpotifySection() {
     const [playbackError, setPlaybackError] = useState<string | null>(null);
 
     const audioRef = useRef<HTMLAudioElement | null>(null);
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
     const playerRef = useRef<any>(null);
 
     // Fetch Now Playing Data
@@ -220,7 +222,7 @@ export default function SpotifySection() {
         <section id="spotify" className="py-12">
             <div className="flex items-end justify-between mb-8">
                 <h2 className="text-2xl font-bold tracking-wide">NOW PLAYING</h2>
-                <span className="text-xs font-mono text-muted-foreground mb-1">/// SECTION: 08</span>
+                <span className="text-xs font-mono text-muted-foreground mb-1">{"/// SECTION: 08"}</span>
             </div>
 
             <FadeIn className="w-full">
@@ -228,6 +230,7 @@ export default function SpotifySection() {
                     {/* Album Art */}
                     <div className="relative w-24 h-24 md:w-32 md:h-32 flex-shrink-0 bg-muted flex items-center justify-center border border-border rounded-sm overflow-hidden group">
                         {data?.albumImageUrl ? (
+                            // eslint-disable-next-line @next/next/no-img-element
                             <img
                                 src={data.albumImageUrl}
                                 alt={data.album}

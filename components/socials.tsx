@@ -1,7 +1,6 @@
 "use client";
 
 import React from 'react'
-import { Github, Linkedin, Instagram, X } from 'lucide-react'
 import { motion } from "motion/react"
 import { BsGithub, BsLinkedin, BsInstagram, BsTwitterX } from 'react-icons/bs';
 
@@ -17,7 +16,7 @@ function Socials() {
         <section className="py-12">
             <div className="flex items-end justify-between mb-6">
                 <h2 className="text-2xl font-bold tracking-wide">SOCIALS</h2>
-                <span className="text-xs font-mono text-muted-foreground mb-1">/// SECTION: 03</span>
+                <span className="text-xs font-mono text-muted-foreground mb-1">{"/// SECTION: 03"}</span>
             </div>
 
             <motion.div

@@ -48,7 +48,7 @@ function WhatIDo() {
             <div className="flex items-end justify-between mb-6">
                 <h2 id="section-title" className="text-2xl font-bold tracking-wide">WHAT I DO</h2>
                 <span className="text-xs font-mono text-muted-foreground mb-1" aria-hidden="true">
-                    /// SECTION: 01
+                    {"/// SECTION: 01"}
                 </span>
             </div>
 

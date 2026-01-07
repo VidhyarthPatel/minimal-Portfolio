@@ -16,7 +16,7 @@ export async function GET() {
 
             const track = recentData.items[0].track;
             const title = track.name;
-            const artist = track.artists.map((_artist: any) => _artist.name).join(", ");
+            const artist = track.artists.map((_artist: { name: string }) => _artist.name).join(", ");
             const album = track.album.name;
             const albumImageUrl = track.album.images[0].url;
             const songUrl = track.external_urls.spotify;
@@ -55,7 +55,7 @@ export async function GET() {
 
             const track = recentData.items[0].track;
             const title = track.name;
-            const artist = track.artists.map((_artist: any) => _artist.name).join(", ");
+            const artist = track.artists.map((_artist: { name: string }) => _artist.name).join(", ");
             const album = track.album.name;
             const albumImageUrl = track.album.images[0].url;
             const songUrl = track.external_urls.spotify;
@@ -83,7 +83,7 @@ export async function GET() {
 
         const isPlaying = song.is_playing;
         const title = song.item.name;
-        const artist = song.item.artists.map((_artist: any) => _artist.name).join(", ");
+        const artist = song.item.artists.map((_artist: { name: string }) => _artist.name).join(", ");
         const album = song.item.album.name;
         const albumImageUrl = song.item.album.images[0].url;
         const songUrl = song.item.external_urls.spotify;

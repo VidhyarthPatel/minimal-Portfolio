@@ -48,7 +48,7 @@ function Technologies() {
       <div className="flex items-end justify-between mb-6">
         <h2 className="text-2xl font-bold tracking-wide">TECH STACK</h2>
         <span className="text-xs font-mono text-muted-foreground mb-1">
-          /// SECTION: 02
+          {"/// SECTION: 02"}
         </span>
       </div>
 

@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from 'react'
-import { Mail, MapPin, Send, Github, Linkedin, Instagram, ArrowUpRight } from 'lucide-react'
+import { Mail, MapPin, Send, Github, Linkedin, Instagram } from 'lucide-react'
 import { FadeIn } from "@/components/ui/motion-wrapper"
 
 function Contact() {
@@ -35,7 +35,7 @@ function Contact() {
         <section id="contact" className="py-20">
             <div className="flex items-end justify-between mb-8">
                 <h2 className="text-2xl font-bold tracking-wide">GET IN TOUCH</h2>
-                <span className="text-xs font-mono text-muted-foreground">/// SECTION: 08</span>
+                <span className="text-xs font-mono text-muted-foreground">{"/// SECTION: 08"}</span>
             </div>
 
             {/* Main Grid Container */}

@@ -20,7 +20,7 @@ function CurrentFocus() {
         <section id="current-focus" className="py-12">
             <div className="flex items-end justify-between mb-6">
                 <h2 className="text-2xl font-bold tracking-wide">CURRENT FOCUS</h2>
-                <span className="text-xs font-mono text-muted-foreground mb-1">/// SECTION: 05</span>
+                <span className="text-xs font-mono text-muted-foreground mb-1">{"/// SECTION: 05"}</span>
             </div>
 
             <ul className="space-y-3 mb-6">
