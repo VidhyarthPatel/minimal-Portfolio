@@ -3,43 +3,20 @@ import { FadeIn } from "@/components/ui/motion-wrapper";
 export default function ExperienceSection() {
   const experiences = [
     {
-      company: "Neer Technologies",
-      role: "FULL STACK DEVELOPER",
-      duration: "May 2025 - Present",
-      location: "Internship • Pune, Maharashtra (Remote)",
-      badges: ["Front-End Development", "Back-End Development"],
+      company: "Vedastik",
+      role: "FRONTEND DEVELOPER",
+      duration: "Dec 2024 - Feb 2025",
+      location: "Freelance • Remote (United Kingdom)",
+      badges: ["Frontend Development", "UI Engineering", "Performance Optimization"],
       highlights: [
-        "Developed full-stack web applications using React, Next.js, and TypeScript",
-        "Built RESTful APIs with Node.js and Express for seamless data integration",
-        "Implemented responsive UI designs with Tailwind CSS and modern web standards",
-        "Collaborated with cross-functional teams to deliver high-quality software solutions"
-      ],
-    },
-    {
-      company: "LISYS Technocraft",
-      role: "PYTHON (AI AND ML) INTERN",
-      duration: "Mar 2024 - Sep 2024",
-      location: "Internship • 7 mos • Pune",
-      badges: ["AI Engineering", "Healthcare Analytics", "Data Pipelines"],
-      highlights: [
-        "Contributed to meaningful AI projects including predictive models for patient readmissions",
-        "Created and executed AI models emphasizing healthcare analytics",
-        "Assisted in refining data pipelines and worked with cross-functional teams to deliver impactful solutions"
-      ],
-    },
-    {
-      company: "Citta Hub",
-      role: "CHIEF EXECUTIVE OFFICER",
-      duration: "Dec 2020 - Apr 2022",
-      location: "Self-employed • 1 yr 5 mos • India",
-      badges: ["Game Development", "Artificial Intelligence"],
-      highlights: [
-        "Led strategic initiatives and managed operations for technology-focused startup",
-        "Developed innovative solutions in game development and AI applications",
-        "Built and managed cross-functional teams to deliver cutting-edge products"
+        "Developed responsive and user-friendly interfaces using React.js and modern CSS frameworks",
+        "Built reusable UI components following best practices for scalability and maintainability",
+        "Collaborated with cross-functional teams to deliver production-ready frontend features under tight deadlines",
+        "Improved user experience through performance optimization and accessibility enhancements"
       ],
     },
   ];
+
 
   return (
     <section id="experience" className="py-12">

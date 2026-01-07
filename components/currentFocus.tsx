@@ -3,16 +3,16 @@ import React from 'react'
 function CurrentFocus() {
     const focusAreas = [
         {
-            title: "AI/ML Engineering",
-            description: "Building intelligent systems"
+            title: "WebRTC",
+            description: "Building real-time communication applications"
         },
         {
-            title: "Backend Architecture",
+            title: "Advanced Backend Architecture",
             description: "Scalable system design"
         },
         {
-            title: "Cybersecurity",
-            description: "Protecting digital assets"
+            title: "UI/UX Design Principles",
+            description: "Creating engaging and intuitive user interfaces"
         }
     ]
 
@@ -35,7 +35,7 @@ function CurrentFocus() {
                 ))}
             </ul>
 
-            <div className="border-t border-border pt-6 space-y-4">
+            {/* <div className="border-t border-border pt-6 space-y-4">
                 <p className="text-muted-foreground text-sm">
                     Available for full-time opportunities and select freelance projects
                 </p>
@@ -51,7 +51,7 @@ function CurrentFocus() {
                         welabs.in
                     </a>
                 </div>
-            </div>
+            </div> */}
         </section>
     )
 }

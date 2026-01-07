@@ -1,15 +1,16 @@
 "use client";
 
 import React from 'react'
-import { Github, Linkedin, Instagram, Twitter } from 'lucide-react'
+import { Github, Linkedin, Instagram, X } from 'lucide-react'
 import { motion } from "motion/react"
+import { BsGithub, BsLinkedin, BsInstagram, BsTwitterX } from 'react-icons/bs';
 
 function Socials() {
     const socialLinks = [
-        { name: 'GITHUB', icon: Github, url: 'https://github.com/vidhyarth' },
-        { name: 'LINKEDIN', icon: Linkedin, url: 'https://linkedin.com/in/vidhyarthpatel' },
-        { name: 'INSTAGRAM', icon: Instagram, url: 'https://instagram.com/vidhyarthpatel' },
-        { name: 'TWITTER', icon: Twitter, url: 'https://twitter.com/vidhyarthpatel' },
+        { name: 'GITHUB', icon: BsGithub, url: 'https://github.com/VidhyarthPatel' },
+        { name: 'LINKEDIN', icon: BsLinkedin, url: 'https://www.linkedin.com/in/vidhyarth-patel/' },
+        { name: 'INSTAGRAM', icon: BsInstagram, url: 'https://www.instagram.com/vidhyarth_patel/' },
+        { name: 'X (TWITTER)', icon: BsTwitterX, url: 'https://x.com/Vidhyarthhhh' },
     ]
 
     return (

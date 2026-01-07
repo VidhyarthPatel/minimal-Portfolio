@@ -34,22 +34,20 @@ export default function Hero() {
       {/* Title */}
       <FadeIn delay={0.7}>
         <p className="text-muted-foreground text-lg mb-2 text-center">
-          SOFTWARE DEVELOPER & AI ENGINEER
+          SOFTWARE DEVELOPER
         </p>
       </FadeIn>
 
       <FadeIn delay={0.8}>
         <p className="text-sm text-muted-foreground mb-8 text-center">
-          Based in: Pune, India
+          Based in: Ahmedabad India
         </p>
       </FadeIn>
 
       {/* Description */}
       <FadeIn delay={0.9}>
         <p className="max-w-2xl mx-auto text-center leading-relaxed text-muted-foreground">
-          I build scalable software solutions and AI systems that solve real problems.
-          Currently working with Python, Golang, and modern web technologies to create
-          applications that perform.
+          I’m a full-stack developer who builds production-ready applications using Next.js, TypeScript, and modern backend technologies, focused on scalability, performance, and clean design.
         </p>
       </FadeIn>
     </div>
