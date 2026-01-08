@@ -8,7 +8,7 @@ function Navbar() {
     const { toggleTheme } = useTheme();
 
     const navLinks = [
-        { name: 'Blog', href: '/#blog' },
+        { name: 'Blog', href: '/blog' },
         { name: 'Resume', href: '/resume' },
     ]
 

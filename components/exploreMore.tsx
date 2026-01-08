@@ -22,7 +22,7 @@ function ExploreMore() {
                 <div className="flex items-center gap-2 text-sm">
                     <span className="text-foreground">└─ Read my latest →</span>
                     <a
-                        href="#blog"
+                        href="/blog"
                         className="px-3 py-1 border border-primary text-primary hover:bg-primary hover:text-primary-foreground transition-colors"
                     >
                         blog.posts

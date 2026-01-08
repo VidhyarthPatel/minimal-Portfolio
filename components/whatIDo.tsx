@@ -72,7 +72,7 @@ function WhatIDo() {
 
                         <p className="text-foreground leading-relaxed">
                             {activity.prefix}{" "}
-                            <strong className="font-semibold text-white">
+                            <strong className="font-semibold text-foreground">
                                 {activity.highlight}
                             </strong>
                             {" "}{activity.suffix}{" "}

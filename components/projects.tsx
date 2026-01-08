@@ -14,69 +14,57 @@ import {
   SiTailwindcss,
   SiFramer,
   SiMui,
-  SiWebrtc
+  SiWebrtc,
+  SiPrisma,
+  SiLangchain
 } from "react-icons/si";
 
 const projects = [
   {
-    id: "workloop",
-    title: "WorkLoop",
-    description: "A comprehensive team management & communication suite with real-time collaboration tools.",
+    id: "ecommerce",
+    title: "Real-World E-Commerce Platform",
+    description: "Production-ready e-commerce platform with secure payments, admin dashboard, and scalable architecture.",
     tech: [
       { icon: SiNextdotjs, name: "Next.js" },
-      { icon: SiMongodb, name: "MongoDB" },
-      { icon: SiWebrtc, name: "WebRTC" }
+      { icon: SiPostgresql, name: "PostgreSQL" },
+      { icon: SiPrisma, name: "Prisma" },
+      { icon: SiStripe, name: "Payments" }
     ],
     links: {
-      github: "https://github.com/vidhyarth/workloop",
-      demo: "#",
-    },
-    status: "Systems Operational",
-  },
-  {
-    id: "second-brain",
-    title: "Second Brain",
-    description: "Personal knowledge capture system designed to organize your digital life efficiently.",
-    tech: [
-      { icon: SiReact, name: "React" },
-      { icon: SiNodedotjs, name: "Node.js" },
-      { icon: SiMui, name: "MUI" }
-    ],
-    links: {
-      github: "https://github.com/vidhyarth/second-brain",
-      demo: "#",
-    },
-    status: "Maintenance Mode",
-  },
-  {
-    id: "portfolio",
-    title: "Portfolio",
-    description: "My digital identity & showcase, built with modern web technologies and animations.",
-    tech: [
-      { icon: SiNextdotjs, name: "Next.js" },
-      { icon: SiFramer, name: "Framer Motion" },
-      { icon: SiTailwindcss, name: "Tailwind" }
-    ],
-    links: {
-      github: "https://github.com/vidhyarth/portfolio",
-      demo: "https://vidhyarthpatel.com",
+      github: "https://github.com/VidhyarthPatel/Ecommerce-puremyst",
+      demo: "https://puremyst.vercel.app",
     },
     status: "Live & Deployed",
   },
   {
-    id: "ecommerce",
-    title: "Shop.exe",
-    description: "Full-stack digital marketplace with secure payments and inventory management.",
+    id: "askpdf",
+    title: "AskPDF – AI Chat",
+    description: "RAG application enabling conversational interaction with PDF documents using semantic search and vector embeddings.",
     tech: [
-      { icon: SiPostgresql, name: "Postgres" },
-      { icon: SiExpress, name: "Express" },
-      { icon: SiStripe, name: "Stripe" }
+      { icon: SiNextdotjs, name: "Next.js" },
+      { icon: SiLangchain, name: "LangChain" },
+      { icon: SiPostgresql, name: "PostgreSQL" }
     ],
     links: {
-      github: "https://github.com/vidhyarth/ecommerce",
-      demo: "#",
+      github: "https://github.com/VidhyarthPatel/askPDF",
+      demo: "https://askpdf-pdf.vercel.app/",
     },
-    status: "Under Development",
+    status: "Systems Operational",
+  },
+  {
+    id: "monk-agency",
+    title: "Monk Agency",
+    description: "High-impact creative agency portfolio with modern UI/UX, smooth page transitions, and advanced animations.",
+    tech: [
+      { icon: SiNextdotjs, name: "Next.js" },
+      { icon: SiTailwindcss, name: "Tailwind" },
+      { icon: SiFramer, name: "Framer Motion" }
+    ],
+    links: {
+      github: "https://github.com/VidhyarthPatel/MONK",
+      demo: "https://monk-agency.vercel.app/",
+    },
+    status: "Live & Deployed",
   },
 ];
 
@@ -95,31 +83,31 @@ export default function Projects() {
             delay={idx * 0.1}
             className="border-l-2 border-primary pl-6"
           >
-            <div className="flex items-start justify-between flex-wrap gap-3 mb-3">
-              <div>
+            <div className="flex flex-col gap-3 mb-3">
+              <div className="flex items-start justify-between gap-4">
                 <h3 className="text-xl font-semibold text-primary">{project.title}</h3>
-                <p className="text-sm text-foreground mt-2">{project.description}</p>
+                <div className="flex gap-3 shrink-0">
+                  <a
+                    href={project.links.github}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-primary hover:text-primary/80 transition-colors"
+                    aria-label="View Github"
+                  >
+                    <Github className="w-5 h-5" />
+                  </a>
+                  <a
+                    href={project.links.demo}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-primary hover:text-primary/80 transition-colors"
+                    aria-label="View Demo"
+                  >
+                    <ExternalLink className="w-5 h-5" />
+                  </a>
+                </div>
               </div>
-              <div className="flex gap-3">
-                <a
-                  href={project.links.github}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-primary hover:text-primary/80 transition-colors"
-                  aria-label="View Github"
-                >
-                  <Github className="w-5 h-5" />
-                </a>
-                <a
-                  href={project.links.demo}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-primary hover:text-primary/80 transition-colors"
-                  aria-label="View Demo"
-                >
-                  <ExternalLink className="w-5 h-5" />
-                </a>
-              </div>
+              <p className="text-sm text-foreground">{project.description}</p>
             </div>
 
             {/* Tech Stack Badges */}
