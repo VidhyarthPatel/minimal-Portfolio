@@ -10,12 +10,35 @@ function Contact() {
         email: '',
         message: ''
     })
+    const [status, setStatus] = useState<'idle' | 'loading' | 'success' | 'error'>('idle');
 
-    const handleSubmit = (e: React.FormEvent) => {
+    const handleSubmit = async (e: React.FormEvent) => {
         e.preventDefault()
-        console.log('Form submitted:', formData)
-        alert('Thank you for your message! I will get back to you soon.')
-        setFormData({ name: '', email: '', message: '' })
+        setStatus('loading');
+
+        try {
+            const res = await fetch('/api/contact', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(formData),
+            });
+
+            const data = await res.json();
+
+            if (res.ok) {
+                setStatus('success');
+                setFormData({ name: '', email: '', message: '' });
+                setTimeout(() => setStatus('idle'), 5000);
+            } else {
+                console.error('Submission error:', data);
+                setStatus('error');
+                setTimeout(() => setStatus('idle'), 5000);
+            }
+        } catch (error) {
+            console.error('Submission error:', error);
+            setStatus('error');
+            setTimeout(() => setStatus('idle'), 5000);
+        }
     }
 
     const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
@@ -26,9 +49,9 @@ function Contact() {
     }
 
     const socialLinks = [
-        { name: 'GITHUB', icon: Github, url: 'https://github.com/vidhyarth' },
-        { name: 'LINKEDIN', icon: Linkedin, url: 'https://linkedin.com/in/vidhyarthpatel' },
-        { name: 'INSTAGRAM', icon: Instagram, url: 'https://instagram.com/vidhyarthpatel' },
+        { name: 'GITHUB', icon: Github, url: 'https://github.com/VidhyarthPatel' },
+        { name: 'LINKEDIN', icon: Linkedin, url: 'https://linkedin.com/in/vidhyarth-patel' },
+        { name: 'INSTAGRAM', icon: Instagram, url: 'https://instagram.com/vidhyarth_patel' },
     ]
 
     return (
@@ -97,73 +120,90 @@ function Contact() {
 
                     {/* Right Column: Form */}
                     <div className="lg:col-span-2">
-                        <form onSubmit={handleSubmit} className="h-full flex flex-col divide-y divide-border">
-                            {/* Name Row */}
-                            <div className="grid md:grid-cols-4 divide-y md:divide-y-0 md:divide-x divide-border">
-                                <div className="md:col-span-1 p-4 bg-secondary/10 flex items-center">
-                                    <label htmlFor="name" className="text-xs font-mono text-muted-foreground">INPUT: NAME</label>
+                        {status === 'success' ? (
+                            <div className="h-full flex flex-col items-center justify-center p-8 text-center space-y-4 animate-in fade-in zoom-in duration-300">
+                                <div className="w-16 h-16 bg-green-500/10 rounded-full flex items-center justify-center mb-2">
+                                    <Send className="w-8 h-8 text-green-500" />
                                 </div>
-                                <div className="md:col-span-3">
-                                    <input
-                                        type="text"
-                                        id="name"
-                                        name="name"
-                                        value={formData.name}
-                                        onChange={handleChange}
-                                        required
-                                        className="w-full h-full p-4 bg-transparent border-none focus:ring-0 focus:bg-secondary/30 transition-colors outline-none placeholder:text-muted-foreground/50"
-                                        placeholder="Enter your name..."
-                                    />
-                                </div>
+                                <h3 className="text-xl font-bold">Message Sent!</h3>
+                                <p className="text-muted-foreground max-w-md">
+                                    Thank you for contacting me. I’ll get back to you soon.
+                                </p>
                             </div>
+                        ) : (
+                            <form onSubmit={handleSubmit} className="h-full flex flex-col divide-y divide-border">
+                                {/* Name Row */}
+                                <div className="grid md:grid-cols-4 divide-y md:divide-y-0 md:divide-x divide-border">
+                                    <div className="md:col-span-1 p-4 bg-secondary/10 flex items-center">
+                                        <label htmlFor="name" className="text-xs font-mono text-muted-foreground">INPUT: NAME</label>
+                                    </div>
+                                    <div className="md:col-span-3">
+                                        <input
+                                            type="text"
+                                            id="name"
+                                            name="name"
+                                            value={formData.name}
+                                            onChange={handleChange}
+                                            required
+                                            className="w-full h-full p-4 bg-transparent border-none focus:ring-0 focus:bg-secondary/30 transition-colors outline-none placeholder:text-muted-foreground/50"
+                                            placeholder="Enter your name..."
+                                        />
+                                    </div>
+                                </div>
 
-                            {/* Email Row */}
-                            <div className="grid md:grid-cols-4 divide-y md:divide-y-0 md:divide-x divide-border">
-                                <div className="md:col-span-1 p-4 bg-secondary/10 flex items-center">
-                                    <label htmlFor="email" className="text-xs font-mono text-muted-foreground">INPUT: EMAIL</label>
+                                {/* Email Row */}
+                                <div className="grid md:grid-cols-4 divide-y md:divide-y-0 md:divide-x divide-border">
+                                    <div className="md:col-span-1 p-4 bg-secondary/10 flex items-center">
+                                        <label htmlFor="email" className="text-xs font-mono text-muted-foreground">INPUT: EMAIL</label>
+                                    </div>
+                                    <div className="md:col-span-3">
+                                        <input
+                                            type="email"
+                                            id="email"
+                                            name="email"
+                                            value={formData.email}
+                                            onChange={handleChange}
+                                            required
+                                            className="w-full h-full p-4 bg-transparent border-none focus:ring-0 focus:bg-secondary/30 transition-colors outline-none placeholder:text-muted-foreground/50"
+                                            placeholder="Enter your email..."
+                                        />
+                                    </div>
                                 </div>
-                                <div className="md:col-span-3">
-                                    <input
-                                        type="email"
-                                        id="email"
-                                        name="email"
-                                        value={formData.email}
-                                        onChange={handleChange}
-                                        required
-                                        className="w-full h-full p-4 bg-transparent border-none focus:ring-0 focus:bg-secondary/30 transition-colors outline-none placeholder:text-muted-foreground/50"
-                                        placeholder="Enter your email..."
-                                    />
-                                </div>
-                            </div>
 
-                            {/* Message Row */}
-                            <div className="grid md:grid-cols-4 divide-y md:divide-y-0 md:divide-x divide-border flex-1">
-                                <div className="md:col-span-1 p-4 bg-secondary/10">
-                                    <label htmlFor="message" className="text-xs font-mono text-muted-foreground">INPUT: MESSAGE</label>
+                                {/* Message Row */}
+                                <div className="grid md:grid-cols-4 divide-y md:divide-y-0 md:divide-x divide-border flex-1">
+                                    <div className="md:col-span-1 p-4 bg-secondary/10">
+                                        <label htmlFor="message" className="text-xs font-mono text-muted-foreground">INPUT: MESSAGE</label>
+                                    </div>
+                                    <div className="md:col-span-3">
+                                        <textarea
+                                            id="message"
+                                            name="message"
+                                            value={formData.message}
+                                            onChange={handleChange}
+                                            required
+                                            rows={8}
+                                            className="w-full h-full p-4 bg-transparent border-none focus:ring-0 focus:bg-secondary/30 transition-colors outline-none resize-none placeholder:text-muted-foreground/50"
+                                            placeholder="Type your message here..."
+                                        />
+                                    </div>
                                 </div>
-                                <div className="md:col-span-3">
-                                    <textarea
-                                        id="message"
-                                        name="message"
-                                        value={formData.message}
-                                        onChange={handleChange}
-                                        required
-                                        rows={8}
-                                        className="w-full h-full p-4 bg-transparent border-none focus:ring-0 focus:bg-secondary/30 transition-colors outline-none resize-none placeholder:text-muted-foreground/50"
-                                        placeholder="Type your message here..."
-                                    />
-                                </div>
-                            </div>
 
-                            {/* Submit Row */}
-                            <button
-                                type="submit"
-                                className="w-full p-4 bg-primary text-primary-foreground hover:bg-primary/90 transition-all flex items-center justify-between group"
-                            >
-                                <span className="font-mono font-bold tracking-wider">INITIALIZE_TRANSMISSION</span>
-                                <Send className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-                            </button>
-                        </form>
+                                {/* Submit Row */}
+                                <button
+                                    type="submit"
+                                    disabled={status === 'loading'}
+                                    className="w-full p-4 bg-primary text-primary-foreground hover:bg-primary/90 transition-all flex items-center justify-between group disabled:opacity-70 disabled:cursor-not-allowed"
+                                >
+                                    <span className="font-mono font-bold tracking-wider">
+                                        {status === 'loading' ? 'TRANSMITTING...' :
+                                            status === 'error' ? 'TRANSMISSION_FAILED' :
+                                                'INITIALIZE_TRANSMISSION'}
+                                    </span>
+                                    <Send className={`w-4 h-4 transition-transform ${status === 'loading' ? 'animate-pulse' : 'group-hover:translate-x-1'}`} />
+                                </button>
+                            </form>
+                        )}
                     </div>
                 </div>
             </FadeIn>
