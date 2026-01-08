@@ -5,16 +5,10 @@ import { FadeIn } from "@/components/ui/motion-wrapper";
 import { ExternalLink, Github } from "lucide-react";
 import {
   SiNextdotjs,
-  SiMongodb,
-  SiReact,
-  SiNodedotjs,
   SiPostgresql,
-  SiExpress,
   SiStripe,
   SiTailwindcss,
   SiFramer,
-  SiMui,
-  SiWebrtc,
   SiPrisma,
   SiLangchain
 } from "react-icons/si";

@@ -76,13 +76,11 @@ export default function SpotifySection() {
             });
 
             player.addListener('ready', ({ device_id }: { device_id: string }) => {
-                console.log('Ready with Device ID', device_id);
                 setDeviceId(device_id);
                 setIsSdkReady(true);
             });
 
             player.addListener('not_ready', ({ device_id }: { device_id: string }) => {
-                console.log('Device ID has gone offline', device_id);
                 setIsSdkReady(false);
             });
 
@@ -200,11 +198,9 @@ export default function SpotifySection() {
 
         // Fallback to Preview
         if (data?.previewUrl) {
-            console.log("Playing preview...");
             playPreview();
         } else {
             // Final fallback: Show error instead of redirecting
-            console.log("No preview available, playback unavailable.");
             setPlaybackError("Playback unavailable");
             setTimeout(() => setPlaybackError(null), 3000);
         }

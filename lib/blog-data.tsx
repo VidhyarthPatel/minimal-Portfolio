@@ -104,7 +104,7 @@ export const blogPosts = [
         content: (
             <>
                 <p className="mb-4">
-                    As developers, we’ve spent decades perfecting the "Request-Response" cycle. But when it comes to live video streaming, voice calls, or instant data sharing, the traditional HTTP model falls apart. You can’t wait for a 3-way TCP handshake when you’re trying to tell your teammate there’s an enemy behind them in a lag-free game.
+                    As developers, we’ve spent decades perfecting the &quot;Request-Response&quot; cycle. But when it comes to live video streaming, voice calls, or instant data sharing, the traditional HTTP model falls apart. You can’t wait for a 3-way TCP handshake when you’re trying to tell your teammate there’s an enemy behind them in a lag-free game.
                 </p>
                 <p className="mb-4">
                     That’s where WebRTC (Web Real-Time Communication) comes in. It is arguably one of the most transformative browser APIs, allowing peer-to-peer (P2P) communication without needing a single plugin.
@@ -114,7 +114,7 @@ export const blogPosts = [
                     At its core, WebRTC is an open-source project that provides browsers and mobile applications with real-time communication capabilities via simple APIs. It allows two devices to talk directly to each other, exchanging audio, video, and arbitrary data.
                 </p>
                 <ul className="list-disc list-inside space-y-2 mb-4 ml-2">
-                    <li><strong>Ultra-low Latency:</strong> Because it uses UDP, it prioritizes speed over "perfect" delivery.</li>
+                    <li><strong>Ultra-low Latency:</strong> Because it uses UDP, it prioritizes speed over &quot;perfect&quot; delivery.</li>
                     <li><strong>P2P Architecture:</strong> Most data travels directly between users, reducing server costs and increasing privacy.</li>
                     <li><strong>End-to-End Encryption:</strong> Security is mandatory; WebRTC encrypts all data using SRTP and DTLS.</li>
                 </ul>
@@ -124,7 +124,7 @@ export const blogPosts = [
                 </p>
                 <ul className="list-disc list-inside space-y-2 mb-4 ml-2">
                     <li><strong>MediaStream (getUserMedia):</strong> Accesses the user’s camera and microphone.</li>
-                    <li><strong>RTCPeerConnection:</strong> The "heavy lifter." This API handles the entire lifecycle of a P2P connection.</li>
+                    <li><strong>RTCPeerConnection:</strong> The &quot;heavy lifter.&quot; This API handles the entire lifecycle of a P2P connection.</li>
                     <li><strong>RTCDataChannel:</strong> Allows for the bidirectional transfer of any data (JSON, files, binary).</li>
                 </ul>
                 <h4 className="text-lg font-semibold mt-6 mb-2">How WebRTC Works (The Lifecycle)</h4>

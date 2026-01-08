@@ -1,4 +1,5 @@
 import React from 'react'
+import Link from "next/link";
 
 function ExploreMore() {
     return (
@@ -10,23 +11,23 @@ function ExploreMore() {
 
             <div className="space-y-4">
                 <div className="flex items-center gap-2 text-sm">
-                    <span className="text-foreground">┌─ Dive into my →</span>
-                    <a
-                        href="#creative"
+                    <span className="text-foreground">┌─ Check out my →</span>
+                    <Link
+                        href="/resume"
                         className="px-3 py-1 border border-primary text-primary hover:bg-primary hover:text-primary-foreground transition-colors"
                     >
-                        creative()
-                    </a>
+                        Resume()
+                    </Link>
                 </div>
 
                 <div className="flex items-center gap-2 text-sm">
                     <span className="text-foreground">└─ Read my latest →</span>
-                    <a
+                    <Link
                         href="/blog"
                         className="px-3 py-1 border border-primary text-primary hover:bg-primary hover:text-primary-foreground transition-colors"
                     >
-                        blog.posts
-                    </a>
+                        blog()
+                    </Link>
                 </div>
             </div>
         </section>
