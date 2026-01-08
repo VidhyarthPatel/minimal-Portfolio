@@ -11,7 +11,6 @@ import {
   SiPostgresql,
   SiMongodb,
   SiPrisma,
-  SiDocker,
   SiWebrtc,
   SiVercel,
   SiGit,
@@ -34,7 +33,6 @@ function Technologies() {
     { icon: SiMongodb, name: "MongoDB" },
     { icon: SiPrisma, name: "Prisma" },
     { icon: SiWebrtc, name: "WebRTC" },
-    { icon: SiDocker, name: "Docker" },
     { icon: SiVercel, name: "Vercel" },
     { icon: SiGit, name: "Git" },
     { icon: SiGithub, name: "GitHub" },
@@ -53,7 +51,7 @@ function Technologies() {
       </div>
 
       <motion.div
-        className="flex flex-wrap gap-3"
+        className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3"
         initial="hidden"
         whileInView="visible"
         viewport={{ once: true, margin: "-50px" }}
@@ -72,10 +70,10 @@ function Technologies() {
               hidden: { opacity: 0, scale: 0.8 },
               visible: { opacity: 1, scale: 1 },
             }}
-            className="px-4 py-2 bg-secondary border border-border text-sm hover:border-primary transition-colors inline-flex items-center gap-2"
+            className="px-4 py-3 bg-secondary/50 border border-border/50 hover:border-primary/50 hover:bg-secondary transition-all duration-300 flex items-center justify-center gap-3 rounded-sm group"
           >
-            <tech.icon className="w-4 h-4" />
-            {tech.name}
+            <tech.icon className="w-5 h-5 text-muted-foreground group-hover:text-primary transition-colors" />
+            <span className="text-md font-medium">{tech.name}</span>
           </motion.div>
         ))}
       </motion.div>

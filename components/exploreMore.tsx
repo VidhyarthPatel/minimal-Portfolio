@@ -5,7 +5,7 @@ function ExploreMore() {
         <section className="py-12">
             <div className="flex items-end justify-between mb-6">
                 <h2 className="text-2xl font-bold tracking-wide">EXPLORE MORE</h2>
-                <span className="text-xs font-mono text-muted-foreground mb-1">{"/// SECTION: 07"}</span>
+                <span className="text-xs font-mono text-muted-foreground mb-1">{"/// SECTION: 08"}</span>
             </div>
 
             <div className="space-y-4">

@@ -22,7 +22,7 @@ export default function ExperienceSection() {
     <section id="experience" className="py-12">
       <div className="flex items-end justify-between mb-8">
         <h2 className="text-2xl font-bold tracking-wide">EXPERIENCE</h2>
-        <span className="text-xs font-mono text-muted-foreground mb-1">{"/// SECTION: 04"}</span>
+        <span className="text-xs font-mono text-muted-foreground mb-1">{"/// SECTION: 05"}</span>
       </div>
 
       <div className="space-y-8">

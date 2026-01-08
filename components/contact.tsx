@@ -35,7 +35,7 @@ function Contact() {
         <section id="contact" className="py-20">
             <div className="flex items-end justify-between mb-8">
                 <h2 className="text-2xl font-bold tracking-wide">GET IN TOUCH</h2>
-                <span className="text-xs font-mono text-muted-foreground">{"/// SECTION: 08"}</span>
+                <span className="text-xs font-mono text-muted-foreground">{"/// SECTION: 09"}</span>
             </div>
 
             {/* Main Grid Container */}
@@ -65,7 +65,7 @@ function Contact() {
                                     className="flex items-center gap-2 text-sm hover:text-primary transition-colors"
                                 >
                                     <Mail className="w-4 h-4" />
-                                    <span>vidhyarthpatel@example.com</span>
+                                    <span>vidyarthpatel@gmail.com</span>
                                 </a>
                             </div>
 
@@ -73,7 +73,7 @@ function Contact() {
                                 <p className="text-xs font-mono text-muted-foreground mb-2">BASE_LOCATION</p>
                                 <div className="flex items-center gap-2 text-sm">
                                     <MapPin className="w-4 h-4" />
-                                    <span>Pune, India</span>
+                                    <span>Gujarat, India</span>
                                 </div>
                             </div>
                         </div>

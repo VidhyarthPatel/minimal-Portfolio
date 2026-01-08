@@ -222,7 +222,7 @@ export default function SpotifySection() {
         <section id="spotify" className="py-12">
             <div className="flex items-end justify-between mb-8">
                 <h2 className="text-2xl font-bold tracking-wide">NOW PLAYING</h2>
-                <span className="text-xs font-mono text-muted-foreground mb-1">{"/// SECTION: 08"}</span>
+                <span className="text-xs font-mono text-muted-foreground mb-1">{"/// SECTION: 04"}</span>
             </div>
 
             <FadeIn className="w-full">

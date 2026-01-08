@@ -85,7 +85,7 @@ export default function Projects() {
     <section id="projects" className="py-12">
       <div className="flex items-end justify-between mb-8">
         <h2 className="text-2xl font-bold tracking-wide">PROJECTS</h2>
-        <span className="text-xs font-mono text-muted-foreground mb-1">{"/// SECTION: 06"}</span>
+        <span className="text-xs font-mono text-muted-foreground mb-1">{"/// SECTION: 07"}</span>
       </div>
 
       <div className="space-y-8">

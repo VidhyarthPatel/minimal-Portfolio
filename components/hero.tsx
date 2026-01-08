@@ -7,7 +7,7 @@ import { motion } from "framer-motion";
 
 export default function Hero() {
   return (
-    <div id="home" className="mx-auto pt-16 pb-12 text-center">
+    <div id="home" className="mx-auto pt-12 pb-12 text-center">
       {/* Profile Image */}
       <FadeIn delay={0.2} className="flex justify-center mb-8">
         <Image
@@ -39,7 +39,7 @@ export default function Hero() {
       </FadeIn>
 
       <FadeIn delay={0.8}>
-        <p className="text-sm text-muted-foreground mb-8 text-center">
+        <p className="text-muted-foreground mb-8 text-center">
           Based in: Gujarat India
         </p>
       </FadeIn>
