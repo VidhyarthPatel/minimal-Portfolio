@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
             description: post.excerpt,
             type: "article",
             publishedTime: post.date,
-            url: `https://vidhyarth.dev/blog/${post.slug}`,
+            url: `https://vidhyarth.me/blog/${post.slug}`,
             authors: ["Vidhyarth Patel"],
         },
         twitter: {

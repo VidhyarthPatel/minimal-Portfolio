@@ -84,7 +84,7 @@ function Contact() {
                             <div className="group">
                                 <p className="text-xs font-mono text-muted-foreground mb-2">EMAIL_ADDRESS</p>
                                 <a
-                                    href="mailto:vidhyarthpatel@example.com"
+                                    href="mailto:vidyarthpatel@gmail.com"
                                     className="flex items-center gap-2 text-sm hover:text-primary transition-colors"
                                 >
                                     <Mail className="w-4 h-4" />
