@@ -34,7 +34,7 @@ export default function Hero() {
       {/* Title */}
       <FadeIn delay={0.7}>
         <p className="text-muted-foreground text-lg mb-2 text-center">
-          SOFTWARE DEVELOPER
+          FULL-STACK DEVELOPER
         </p>
       </FadeIn>
 
