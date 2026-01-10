@@ -8,7 +8,7 @@ function Footer() {
 
                 <div className="flex items-center gap-4">
                     <a
-                        href="https://github.com/VidhyarthPatel/Portfolio"
+                        href="https://github.com/VidhyarthPatel/minimal-Portfolio"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="hover:text-primary transition-colors"
@@ -17,7 +17,7 @@ function Footer() {
                     </a>
                     <span>•</span>
                     <a
-                        href="https://github.com/VidhyarthPatel/Portfolio"
+                        href="https://github.com/VidhyarthPatel/minimal-Portfolio"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="hover:text-primary transition-colors"
