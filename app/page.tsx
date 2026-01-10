@@ -6,7 +6,7 @@ import Contact from "@/components/contact";
 import WhatIDo from "@/components/whatIDo";
 import CurrentFocus from "@/components/currentFocus";
 import ExploreMore from "@/components/exploreMore";
-import Footer from "@/components/footer";
+
 import ClientLayout from "@/components/clientLayout";
 import Socials from "@/components/socials";
 import SpotifySection from "@/components/spotify";
@@ -48,7 +48,7 @@ export default function Home() {
         <ExploreMore />
         <Contact />
       </div>
-      <Footer />
+
     </ClientLayout>
   );
 }

@@ -6,7 +6,7 @@ import { ExternalLink, Github } from "lucide-react";
 import {
   SiNextdotjs,
   SiPostgresql,
-  SiStripe,
+  SiRazorpay,
   SiTailwindcss,
   SiFramer,
   SiPrisma,
@@ -22,13 +22,13 @@ const projects = [
       { icon: SiNextdotjs, name: "Next.js" },
       { icon: SiPostgresql, name: "PostgreSQL" },
       { icon: SiPrisma, name: "Prisma" },
-      { icon: SiStripe, name: "Payments" }
+      { icon: SiRazorpay, name: "Razorpay" }
     ],
     links: {
       github: "https://github.com/VidhyarthPatel/Ecommerce-puremyst",
       demo: "https://puremyst.vercel.app",
     },
-    status: "Live & Deployed",
+    status: "MVP Live",
   },
   {
     id: "askpdf",
@@ -43,7 +43,7 @@ const projects = [
       github: "https://github.com/VidhyarthPatel/askPDF",
       demo: "https://askpdf-pdf.vercel.app/",
     },
-    status: "Systems Operational",
+    status: "Live & Deployed",
   },
   {
     id: "monk-agency",
